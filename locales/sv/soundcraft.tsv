@@ -1747,7 +1747,7 @@
 	stretch	sträck
 @msg	stretch ratio {ratio} is outside 0.1..10	sträckningskvoten {ratio} ligger utanför 0.1..10
 	Stretch...	Sträck...
-	Strip	Kanal
+	Strip	Ta bort
 	Strip Silence	Ta bort tystnad
 	Strip Silence Rectangles	Rektanglar för tystnadsborttagning
 	Sub	Sub
